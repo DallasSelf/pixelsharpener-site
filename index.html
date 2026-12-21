@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dallas Self</title>
 <meta name="claude:search" content="A one-page personal website for a technical director who leads teams producing AI training data. It shows results as before-and-after bars, the most recent role, selected projects, background, and a link to view his resume. Light paper background with rust and teal accents and tall condensed headings, like a production report.">
-<meta name="description" content="Dallas Self leads teams that produce and review visual training data for AI models. Data quality, AI evaluation and program management. Dallas–Fort Worth, open to remote.">
+<meta name="description" content="Dallas Self leads teams that produce and review visual training data for AI models. Data quality, AI evaluation, AI safety and program management. Dallas–Fort Worth, open to remote.">
 <style>
 /* VOICE: plain, factual, a working professional's page, no slogans.
    IDEA: a production report sheet: labeled fields, hard rules, numbers that moved.
    PICTURE: the hero's results panel, before-and-after bars for approval rate.
    COLOUR and TYPE: Pixel Sharpener print theme: paper, ink, ember rust, signal teal. Bebas Neue, Barlow, IBM Plex Mono labels.
-   LAYOUT: header, hero with results panel, recent role, projects, background, contact footer. Stacks under 760px. */
+   LAYOUT: header, hero with results panel, recent role, projects, AI safety, background, contact footer. Stacks under 760px. */
 @font-face{font-family:"Bebas Neue";src:url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Barlow";src:url(fonts/barlow-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Barlow";src:url(fonts/barlow-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -45,12 +45,13 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{font:500 12px/16px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:14px 10px}
 .nav a:hover{color:var(--ember)}
+@media(max-width:760px){html{scroll-padding-top:120px}}
 </style>
 <header class="top">
   <div class="wrap">
     <a class="mark" href="#top">Dallas Self<span>.</span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#work">Work</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a>
+      <a href="#work">Work</a><a href="#projects">Projects</a><a href="#safety">AI safety</a><a href="#background">Background</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -181,18 +182,62 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
       <article class="card">
         <span class="label">Unreal Engine 5 · side project</span>
         <h3>Synthetic data generator</h3>
-        <p>A procedural scene builder that renders labeled image data with object masks, aimed at training perception models for search-and-rescue robots.</p>
-        <div class="stat"><div><b>UE5</b><span>PCG and Movie Render Queue</span></div></div>
-        <span class="soon">Write-up coming soon</span>
+        <p>A tool to create training images for search-and-rescue robots. It will build randomized ruined streets and render each image with matching depth, object masks and camera data.</p>
+        <span class="soon">In progress</span>
       </article>
       <article class="card sig">
         <span class="label">Blender extension · side project</span>
         <h3>AI 3D Asset Checker</h3>
-        <p>A Blender extension that checks AI-generated 3D models for mesh, UV, scale, texture-map and rig problems. Testing it on two Tripo3D models turned up the problems below.</p>
-        <div class="stat"><div><b>~5M</b><span>triangles in a handheld camera</span></div><div><b>311</b><span>open edges on a character</span></div></div>
+        <p>A Blender extension that checks AI-generated 3D models for mesh, UV, scale, texture-map and rig problems. Each check gets a pass, warning or fail, and it can go through a whole folder and write a report.</p>
         <a class="more" href="https://github.com/DallasSelf/blender-asset-checker" rel="noopener">View on GitHub →</a>
       </article>
     </div>
+  </div>
+</section>
+
+<style>
+.safe{background:var(--ink);color:var(--bg)}
+.safe h2{max-width:15em}
+.safe .label{color:#A29C92}
+.safe .intro{max-width:38em;font-size:clamp(18px,1.6vw,20px);color:#CFC7B8;margin:0 0 34px}
+.safe .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.safe .item{border-top:1px solid #34383C;padding:22px 0 26px}
+.safe h3{font-size:30px;margin:0 0 8px}
+.safe .item p{margin:0 0 12px}
+.safe .proof{font-size:15px;color:#CFC7B8;border-left:2px solid #E0692F;padding-left:12px}
+.safe .proof a{color:var(--bg)}
+.safe .btn.solid{background:var(--bg);color:var(--ink);border-color:var(--bg);margin-top:10px}
+.safe .btn.solid:hover{background:var(--ember);border-color:var(--ember);color:var(--bg)}
+.safe a:focus-visible{outline-color:var(--bg)}
+@media(max-width:760px){.safe .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band safe" id="safety">
+  <div class="wrap">
+    <div class="sec-head"><h2>Safer AI for your company and your people</h2><span class="label">AI safety · guardrails</span></div>
+    <p class="intro">AI can be wrong and sound sure of itself. It can produce something harmful, or expose data that should have stayed private. I can help your team find those problems before your customers and employees do, and set up checks that keep them from coming back.</p>
+    <div class="grid">
+      <div class="item">
+        <h3>Test it before people rely on it</h3>
+        <p>Agree on what good and unacceptable output look like, test against that standard, and study the failures as well as the average score.</p>
+        <div class="proof">My M.S. thesis measured an AI agent against a baseline across 1,800 logged runs.</div>
+      </div>
+      <div class="item">
+        <h3>Put guardrails in place</h3>
+        <p>Set limits on what an AI tool can see and do, and add automatic checks that pass, flag or stop its output.</p>
+        <div class="proof">My <a href="https://github.com/DallasSelf/blender-asset-checker" rel="noopener">AI 3D Asset Checker</a> gives AI-generated models a pass, warning or fail before anyone uses them.</div>
+      </div>
+      <div class="item">
+        <h3>Keep people in charge</h3>
+        <p>Decide which output needs a person's approval, train reviewers to one standard, and trace each failure to its cause.</p>
+        <div class="proof">I led a 45-person team this way. Approval rose from 73% to 88%.</div>
+      </div>
+      <div class="item">
+        <h3>Set rules people can follow</h3>
+        <p>Write plain guidance on private data, licensing and approved tools, so staff know what is allowed and who to ask.</p>
+        <div class="proof">I check AI model licenses before client work, and I keep confidential projects confidential.</div>
+      </div>
+    </div>
+    <a class="btn solid" href="https://www.linkedin.com/in/dallasself" rel="noopener">Talk to me about safer AI</a>
   </div>
 </section>
 
