@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dallas Self</title>
-<meta name="claude:search" content="A one-page personal website for a technical director who leads teams producing AI training data. It shows results as before-and-after bars, the most recent role, selected projects, background, and a link to view his resume. Light paper background with rust and teal accents and tall condensed headings, like a production report.">
-<meta name="description" content="Dallas Self leads teams that produce and review visual training data for AI models. Data quality, AI evaluation, AI safety and program management. Dallas–Fort Worth, open to remote.">
+<meta name="claude:search" content="A one-page personal website for a data quality and AI operations lead. It shows his focus areas, current role, selected projects, background, and a resume download. Light paper background with rust and teal accents and tall condensed headings, like a production report.">
+<meta name="description" content="Dallas Self, Data Quality and AI Operations Lead. AI data quality, evaluation and generative AI workflows. Arlington, Texas, open to remote.">
 <style>
 /* VOICE: plain, factual, a working professional's page, no slogans.
    IDEA: a production report sheet: labeled fields, hard rules, numbers that moved.
-   PICTURE: the hero's results panel, before-and-after bars for approval rate.
+   PICTURE: the hero's focus panel, what I work on.
    COLOUR and TYPE: Pixel Sharpener print theme: paper, ink, ember rust, signal teal. Bebas Neue, Barlow, IBM Plex Mono labels.
    LAYOUT: header, hero with results panel, recent role, projects, AI safety, background, contact footer. Stacks under 760px. */
 @font-face{font-family:"Bebas Neue";src:url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -76,9 +76,14 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
 .bar.now .fill{background:var(--ember)}.bar.now{color:var(--ink)}
 .bar .v{text-align:right;white-space:nowrap}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.focus{list-style:none;margin:0 0 22px;padding:0}
+.focus li{padding:10px 0;border-top:1px solid var(--line)}
+.focus li:first-child{border-top:0;padding-top:0}
+.focus b{display:block;font:400 24px/1.1 var(--display);letter-spacing:.03em}
+.focus span{font-size:15px;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
 .facts div{background:var(--surface);padding:14px 0 0}
-.facts div:nth-child(n+2){padding-left:16px}
+.facts div:nth-child(2){padding-left:16px}
 .facts b{display:block;font:400 34px/1 var(--display);color:var(--signal)}
 .facts span{font-size:14px;color:var(--muted)}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -86,26 +91,27 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="role">Data quality // AI evaluation // Program management</div>
+      <div class="role">Data quality // AI operations</div>
       <h1>Dallas Self</h1>
-      <p class="lede">I lead teams that produce and review visual training data for AI. Most recently I led 45 VFX artists producing training data for a frontier AI video model at a major tech company, and I owned the final quality check before delivery.</p>
-      <p class="where">Dallas–Fort Worth, Texas. Open to remote.</p>
+      <p class="lede">I lead AI data quality work and set the standards teams deliver against. I write review rubrics and acceptance criteria, run final quality review, and turn the problems I find into training and process fixes.</p>
+      <p class="where">Arlington, Texas. Open to remote.</p>
       <div class="ctas">
-        <a class="btn solid" href="files/Dallas_Self_Resume.pdf" target="_blank" rel="noopener">View resume</a>
         <a class="btn line" href="https://www.linkedin.com/in/dallasself" rel="noopener">LinkedIn</a>
+        <a class="btn line" href="https://github.com/DallasSelf" rel="noopener">GitHub</a>
       </div>
     </div>
-    <div class="panel" aria-label="Team results, mid-2026 to December 2026">
-      <div class="head"><span class="label">Team results</span><span class="label">Mid-2026 to Dec 2026</span></div>
-      <div class="metric">
-        <div class="name"><b>Data approval rate</b><span class="big">+15 pts</span></div>
-        <div class="bar"><span>Before</span><span class="track"><span class="fill" style="width:73%"></span></span><span class="v">73%</span></div>
-        <div class="bar now"><span>After</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="v">88%</span></div>
-      </div>
+    <div class="panel" aria-label="What I work on">
+      <div class="head"><span class="label">What I work on</span><span class="label">Data · AI · people</span></div>
+      <ul class="focus">
+        <li><b>AI data quality</b><span>Review rubrics, acceptance criteria, final quality review and written feedback</span></li>
+        <li><b>AI evaluation</b><span>Judging AI output across video, 3D and text against written guidelines</span></li>
+        <li><b>Data operations</b><span>SQL, metadata checks, pipeline monitoring and automated data quality tests</span></li>
+        <li><b>Generative AI workflows</b><span>ComfyUI, LoRA training, image and video models, batch passes</span></li>
+        <li><b>Training and leadership</b><span>Team leadership, workshops and training documentation</span></li>
+      </ul>
       <div class="facts">
-        <div><b>45</b><span>people led</span></div>
-        <div><b>60+</b><span>quality reviews a week</span></div>
-        <div><b>+50%</b><span>weekly output, about 40 to 60+</span></div>
+        <div><b>20+</b><span>years of visual work</span></div>
+        <div><b>M.S.</b><span>Computer Science, machine learning</span></div>
       </div>
     </div>
   </div>
@@ -132,23 +138,22 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
     <div class="job">
       <div>
         <span class="label">Aquent · contract</span>
-        <h3>Technical Director, Visual AI Training Data</h3>
-        <div class="meta">Client confidential. Remote.</div>
+        <h3>Technical Director</h3>
+        <div class="meta">Client confidential.</div>
         <div class="tags"><span>Quality review</span><span>Team leadership</span><span>Pipeline coordination</span><span>Training</span></div>
       </div>
       <ul>
-        <li>Led 45 VFX artists across several sub-teams producing photoreal live-action training data for a frontier AI video model at a major tech company.</li>
-        <li>Reviewed and rated 60+ shots a week against the client benchmark. Mine was the final quality check before delivery.</li>
-        <li>Raised weekly output from about 40 videos to 60+ while the approval rate went from 73% to 88%.</li>
-        <li>Trained artists in compositing techniques to get more shots accepted on the first pass.</li>
-        <li>Coordinated the render and submission pipeline and the team's 3D asset request workflow.</li>
+        <li>Led a team of VFX artists across several sub-teams.</li>
+        <li>Wrote the review rubric and acceptance criteria, and ran the final quality review with written feedback to each artist.</li>
+        <li>Traced rejection patterns to root causes and turned them into training and process fixes.</li>
+        <li>Ran parallel workstreams with clear owners and status.</li>
       </ul>
     </div>
   </div>
 </section>
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
 .card{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--ink);padding:22px 22px 24px;display:flex;flex-direction:column}
 .card.hot{border-top-color:var(--ember)}.card.sig{border-top-color:var(--signal)}
 .card h3{font-size:34px;margin:10px 0 10px}
@@ -163,33 +168,62 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
 </style>
 <section class="band" id="projects">
   <div class="wrap">
-    <div class="sec-head"><h2>Selected projects</h2><span class="label">Research · production · side projects</span></div>
+    <div class="sec-head"><h2>Selected projects</h2><span class="label">Research · tools · production</span></div>
     <div class="cards">
       <article class="card sig">
-        <span class="label">M.S. thesis · Machine learning</span>
+        <span class="label">M.S. thesis · 2025</span>
         <h3>RAGCraft</h3>
         <p>Experiential memory for AI agents. Agents in Minecraft store what they tried, what failed and what worked, then use those memories on the next attempt. I compared raw and distilled memory against a no-memory baseline across three task types.</p>
         <div class="stat"><div><b>1,800</b><span>logged runs</span></div><div><b>3</b><span>conditions compared</span></div></div>
         <span class="label">Node.js · Mineflayer · Python · vector retrieval</span>
       </article>
-      <article class="card hot">
-        <span class="label">VFX · 20+ years of visual work</span>
-        <h3>Integration reel</h3>
-        <p>Compositing and 3D integration work from my production years. This is the hands-on skill behind how I review shots and train artists.</p>
-        <div class="stat"><div><b>2022–23</b><span>SPIN VFX compositor</span></div></div>
-        <a class="more" href="https://youtu.be/_klVy1FQY8o" rel="noopener">Watch the reel →</a>
-      </article>
       <article class="card">
-        <span class="label">Unreal Engine 5 · side project</span>
+        <span class="label">Unreal Engine 5</span>
         <h3>Synthetic data generator</h3>
-        <p>A tool to create training images for search-and-rescue robots. It will build randomized ruined streets and render each image with matching depth, object masks and camera data.</p>
-        <span class="soon">In progress</span>
+        <p>A procedural scene builder that outputs image, depth and object-mask data with camera data for every frame, aimed at training perception models for search-and-rescue robots.</p>
+        <div class="stat"><div><b>UE5</b><span>PCG and Movie Render Queue</span></div></div>
+      </article>
+      <article class="card hot">
+        <span class="label">Generative AI · ComfyUI</span>
+        <h3>ComfyUI workflows</h3>
+        <p>Workflows for client VFX work, including depth, matting, compositing and rigging. I train realistic and 3D stylized LoRAs, run batches for depth and normal passes and style checks, and judge output for motion, artifacts and style drift.</p>
+        <div class="stat"><div><b>LoRA</b><span>FluxGym and Ostris AI Toolkit</span></div></div>
+        <span class="label">Flux · SDXL · Wan · Hunyuan · LTX · Kling · Seedance</span>
       </article>
       <article class="card sig">
-        <span class="label">Blender extension · side project</span>
-        <h3>AI 3D Asset Checker</h3>
-        <p>A Blender extension that checks AI-generated 3D models for mesh, UV, scale, texture-map and rig problems. Each check gets a pass, warning or fail, and it can go through a whole folder and write a report.</p>
+        <span class="label">Blender extension · 2026</span>
+        <h3>Asset Checker</h3>
+        <p>A Blender extension that checks AI-generated 3D models for errors before they go into a scene.</p>
+        <div class="stat"><div><b>Python</b><span>Blender add-on</span></div></div>
         <a class="more" href="https://github.com/DallasSelf/blender-asset-checker" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <span class="label">Python tool · 2026</span>
+        <h3>AI Video QA Checker</h3>
+        <p>A command-line tool that checks AI-generated video for flicker, temporal breaks, frozen frames and edge shimmer, and writes a report that marks where each problem is.</p>
+        <div class="stat"><div><b>Python</b><span>HTML and JSON reports</span></div></div>
+        <a class="more" href="https://github.com/DallasSelf/ai-video-qa-checker" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card hot">
+        <span class="label">Python tool · 2026</span>
+        <h3>LLM Eval Toolkit</h3>
+        <p>Tools for human evaluation of AI responses: rubric scoring, side-by-side comparison, rater agreement and a report that shows where raters disagree.</p>
+        <div class="stat"><div><b>Python</b><span>rubrics, agreement, reports</span></div></div>
+        <a class="more" href="https://github.com/DallasSelf/llm-eval-toolkit" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card sig">
+        <span class="label">AI governance · 2026</span>
+        <h3>Claude Code Governance Kit</h3>
+        <p>A starter kit for rolling out AI coding agents responsibly: a policy template, risk tiers, example settings, a training guide and a six-week pilot plan.</p>
+        <div class="stat"><div><b>3</b><span>example settings profiles</span></div></div>
+        <a class="more" href="https://github.com/DallasSelf/claude-code-governance-kit" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <span class="label">VFX · 20+ years of visual work</span>
+        <h3>Integration reel</h3>
+        <p>Compositing and 3D integration work from my production years, including SPIN VFX.</p>
+        <div class="stat"><div><b>2022–23</b><span>SPIN VFX compositor</span></div></div>
+        <a class="more" href="https://youtu.be/_klVy1FQY8o" rel="noopener">Watch the reel →</a>
       </article>
     </div>
   </div>
@@ -229,7 +263,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
       <div class="item">
         <h3>Keep people in charge</h3>
         <p>Decide which output needs a person's approval, train reviewers to one standard, and trace each failure to its cause.</p>
-        <div class="proof">I led a 45-person team this way. Approval rose from 73% to 88%.</div>
+        <div class="proof">I wrote the review rubric for a team of VFX artists, ran the final quality review and gave each artist written feedback.</div>
       </div>
       <div class="item">
         <h3>Set rules people can follow</h3>
@@ -259,17 +293,19 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
     <div class="sec-head"><h2>Background</h2><span class="label">People, process, production</span></div>
     <div class="bg">
       <ul class="tl">
-        <li><span class="when">2025 – 2026</span><div><b>Technical Director, Aquent</b><span class="d">Training data for a frontier AI video model at a major tech company</span></div></li>
-        <li><span class="when">2020 – now</span><div><b>Founder, Pixel Sharpener</b><span class="d">Independent creative technology studio: VFX, AI-assisted media, workflow design</span></div></li>
-        <li><span class="when">2022 – 2023</span><div><b>Compositor and VFX Generalist, SPIN VFX</b><span class="d">Review-driven production, revisions, version quality, deadlines</span></div></li>
-        <li><span class="when">2004 – 2008</span><div><b>Training Instructor, Bank One / Chase Card Services</b><span class="d">Service to Sales training for card services teams</span></div></li>
+        <li><span class="when">2025 – 2026</span><div><b>Technical Director (contract), Aquent</b><span class="d">On assignment with a large tech company</span></div></li>
+        <li><span class="when">2026</span><div><b>AI Response Evaluator (contract), Micro1</b><span class="d">Judged AI-generated answers for quality and accuracy</span></div></li>
+        <li><span class="when">2020 – 2025</span><div><b>Technical Lead and Founder, Pixel Sharpener</b><span class="d">Creative-technology studio: AI agents and workflow automation, synthetic data, data quality tools</span></div></li>
+        <li><span class="when">2022 – 2023</span><div><b>Compositor and Motion Graphics, SPIN VFX</b><span class="d">Netflix and Amazon Prime series, review-driven pipeline</span></div></li>
+        <li><span class="when">2008 – 2020</span><div><b>Owner and Illustrator, Saint Dallas</b><span class="d">Client artwork, managed artists, built client databases in Excel and SQL</span></div></li>
+        <li><span class="when">2004 – 2008</span><div><b>Training Instructor, Bank One / Chase Card Services</b><span class="d">Created training materials, trained trainers and supervisors, tracked training in SQL</span></div></li>
       </ul>
       <div class="edu">
         <span class="label">Education</span>
         <h3 style="margin-top:12px">Degrees</h3>
         <p><b>M.S. Computer Science, Machine Learning</b><span>Full Sail University, 2025</span></p>
         <p><b>B.S. Computer Animation, VFX</b><span>Full Sail University, 2022</span></p>
-        <p><b>B.S. Computer Science</b><span>Southwest Missouri State, 2004</span></p>
+        <p><b>B.S. Computer Science</b><span>Southwest Missouri State University, 2004</span></p>
       </div>
     </div>
   </div>
@@ -288,12 +324,12 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--signal);outline-offse
 <footer class="foot" id="contact">
   <div class="wrap">
     <h2>Let's talk</h2>
-    <p>I'm looking for data quality and technical program manager roles at AI and robotics companies, especially in AI evaluation, safety and governance. The fastest way to reach me is LinkedIn.</p>
+    <p>I'm looking for data quality, data operations and AI operations roles. The fastest way to reach me is LinkedIn or email.</p>
     <div class="ctas">
       <a class="btn solid" href="https://www.linkedin.com/in/dallasself" rel="noopener">Message me on LinkedIn</a>
-      <a class="btn line" href="files/Dallas_Self_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+      <a class="btn line" href="mailto:DallasDSelf@gmail.com">Email me</a>
     </div>
-    <div class="base"><span>Dallas Self · Pixel Sharpener</span><span>Dallas–Fort Worth, TX</span></div>
+    <div class="base"><span>Dallas Self · Pixel Sharpener</span><span>Arlington, TX</span></div>
   </div>
 </footer>
 
